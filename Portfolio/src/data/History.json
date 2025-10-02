@@ -1,0 +1,38 @@
+[
+    {
+        "role": "Java Programming Intern",
+        "organisation": "Codsoft",
+        "startDate": "Dec, 2024",
+        "endDate": "Jan, 2025",
+        "experiences": [
+            "Completed hands-on tasks and mini-projects using Java",
+            "Gained practical exposure to exception handling, arrays, and data structures",
+            "Enhanced coding practices through real-time internship projects"
+        ],
+        "imageSrc": "history/codsoft.png"
+    },
+    {
+        "role": "App Developer Intern",
+        "organisation": "Mentor Circuits",
+        "startDate": "Jun, 2024",
+        "endDate": "Present",
+        "experiences": [
+            "Developing modern frontend features using React and Tailwind",
+            "Built secure login systems with database integration",
+            "Collaborating on fullstack app development and UI improvements"
+        ],
+        "imageSrc": "history/mentorcircuits.png"
+    },
+    {
+        "role": "Student Developer",
+        "organisation": "Personal & College Projects",
+        "startDate": "Jun, 2023",
+        "endDate": "Present",
+        "experiences": [
+            "Designed and developed multiple frontend projects with React and Figma",
+            "Practiced building fullstack apps with Node, SQL, and MongoDB",
+            "Actively improving skills in HTML, CSS, JavaScript, and UI/UX"
+        ],
+        "imageSrc": "history/student.png"
+    }
+]
